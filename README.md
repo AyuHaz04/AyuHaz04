@@ -33,6 +33,4 @@ I'm an Electronics and Communication Engineering graduate from VIT Vellore, inte
 - 💼 LinkedIn: [Ayush Hazra](https://www.linkedin.com/in/ayush-hazra/)
 - 💻 GitHub: [AyuHaz04](https://github.com/AyuHaz04)
 - 📧 Email: ayushh20004@gmail.com)
-- 💼 LinkedIn: [Ayush Hazra](https://www.linkedin.com/in/ayush-hazra/)
-- 💻 GitHub: [AyuHaz04](https://github.com/AyuHaz04)
-- 📧 Email: ayushh20004@gmail.com
+
