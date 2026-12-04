@@ -29,5 +29,9 @@ I'm an Electronics and Communication Engineering graduate from VIT Vellore, inte
 
 ### Connect With Me
 
-- [LinkedIn](https://www.linkedin.com/in/ayush-hazra/)
-- [GitHub](https://github.com/AyuHaz04)
+### Connect With Me
+
+- 🌐 Portfolio: [Visit Website](https://your-portfolio-url.vercel.app)
+- 💼 LinkedIn: [Ayush Hazra](https://www.linkedin.com/in/ayush-hazra/)
+- 💻 GitHub: [AyuHaz04](https://github.com/AyuHaz04)
+- 📧 Email: ayushh20004@gmail.com
